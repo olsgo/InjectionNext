@@ -22,6 +22,7 @@
 extern NSString *INJECTION_KEY;
 #undef INJECTION_APP_NAME
 #define INJECTION_APP_NAME "InjectionNext"
+#define APP_NAME INJECTION_APP_NAME
 #define APP_PREFIX "🔥 "
 #define DYLIB_PREFIX "/eval_injection_" // Was expected by DLKit
 
