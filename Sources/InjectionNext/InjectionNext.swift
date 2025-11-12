@@ -19,7 +19,7 @@ import InjectionImpl
 open class InjectionNext: SimpleSocket {
 
     func log(_ msg: String) {
-        print(APP_PREFIX+APP_NAME+": "+msg)
+        print(APP_PREFIX+INJECTION_APP_NAME+": "+msg)
     }
     func error(_ msg: String) {
         log("⚠️ "+msg)
@@ -126,7 +126,7 @@ open class InjectionNext: SimpleSocket {
                 if count % howOften == 0 && getenv("INJECTION_SKINT") == nil {
                     log("Seems like you're using injection quite a bit. " +
                         "Have you considered sponsoring the project at " +
-                        "https://github.com/johnno1962/\(APP_NAME) or " +
+                        "https://github.com/johnno1962/\(INJECTION_APP_NAME) or " +
                         "asking your boss if they should? (This messsage " +
                         "prints every \(howOften) injections.)")
                 }
